@@ -1,0 +1,78 @@
+@use "./style/button.scss";
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  background-color: #161616;
+  color: whitesmoke;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.highlight {
+  color: #d20d3b;
+}
+
+// Loading screen styles
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #161616;
+  color: whitesmoke;
+
+  h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+// Mobile responsiveness
+@media (max-width: 768px) {
+  html,
+  body,
+  #root {
+    font-size: 14px;
+  }
+
+  .loading-screen {
+    padding: 2rem 1rem;
+
+    h1 {
+      font-size: 1.3rem;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  html,
+  body,
+  #root {
+    font-size: 13px;
+  }
+
+  .loading-screen {
+    h1 {
+      font-size: 1.2rem;
+    }
+  }
+}
